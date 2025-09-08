@@ -1,0 +1,12 @@
+{
+  "name": "cypress-demoqa-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "open": "cypress open",
+    "test": "cypress run --e2e"
+  },
+  "devDependencies": {
+    "cypress": "^13.14.0"
+  }
+}
